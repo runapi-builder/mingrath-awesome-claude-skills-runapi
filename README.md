@@ -249,6 +249,7 @@ Skills that ship with Claude Code or are maintained by Anthropic.
 
 - [anthropic-sdk](https://github.com/anthropics/skills) - Integrates the Anthropic API with proper error handling, streaming, tool use, and token management.
 - [openai-sdk](https://github.com/anthropics/skills) - Integrates OpenAI APIs with function calling, structured outputs, embeddings, and fine-tuning workflows.
+- [runapi-cli](https://github.com/runapi-ai/cli-skill) - Uses the RunAPI CLI for AI image, video, music/audio, and other model API jobs.
 - [embedding-pipeline](https://github.com/anthropics/skills) - Builds embedding pipelines for semantic search, clustering, and RAG applications with vector database integration.
 - [rag-builder](https://github.com/anthropics/skills) - Creates Retrieval-Augmented Generation systems with document chunking, vector indexing, and context assembly.
 
